@@ -51,7 +51,7 @@
     "rimraf": "6.1.7",
     "standard-version": "9.5.0",
     "ts-node": "10.9.2",
-    "tsup": "8.5.1",
+    "tsup": "9.0.0",
     "typescript": "5.9.3",
     "vitest": "2.1.9"
   },
